@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navigation Menu</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .nav-menu {
+            background-color: #5a9e5a;
+            display: flex;
+            position: relative;
+        }
+
+        .nav-item {
+            flex: 1;
+            position: relative;
+        }
+
+        .nav-link {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            text-align: center;
+            font-size: 14px;
+            background-color: #5a9e5a;
+            border-right: 1px solid rgba(255,255,255,0.2);
+            transition: background-color 0.3s;
+        }
+
+        .nav-item:last-child .nav-link {
+            border-right: none;
+        }
+
+        .nav-link:hover {
+            background-color: #4a8e4a;
+        }
+
+        .dropdown {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: #5a9e5a;
+            min-width: 120px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            opacity: 0;
+            visibility: hidden;
+            transform: translateY(-10px);
+            transition: all 0.3s ease;
+            z-index: 1000;
+        }
+
+        .nav-item:hover .dropdown {
+            opacity: 1;
+            visibility: visible;
+            transform: translateY(0);
+        }
+
+        .dropdown-item {
+            display: block;
+            color: white;
+            text-decoration: none;
+            padding: 12px 16px;
+            font-size: 13px;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+            transition: background-color 0.3s;
+        }
+
+        .dropdown-item:last-child {
+            border-bottom: none;
+        }
+
+        .dropdown-item:hover {
+            background-color: #4a8e4a;
+        }
+
+        .content {
+            padding: 30px;
+            line-height: 1.6;
+            color: #333;
+        }
+
+        .content p {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="nav-menu">
+            <div class="nav-item">
+                <a href="#" class="nav-link" onclick="return false;">Home</a>
+            </div>
+            <div class="nav-item">
+                <a href="#" class="nav-link" onclick="return false;">Categories</a>
+                <div class="dropdown">
+                    <a href="#" class="dropdown-item" onclick="return false;">Men</a>
+                    <a href="#" class="dropdown-item" onclick="return false;">Women</a>
+                    <a href="#" class="dropdown-item" onclick="return false;">Kids</a>
+                    <a href="#" class="dropdown-item" onclick="return false;">Shoes</a>
+                </div>
+            </div>
+            <div class="nav-item">
+                <a href="#" class="nav-link" onclick="return false;">About</a>
+            </div>
+            <div class="nav-item">
+                <a href="#" class="nav-link" onclick="return false;">Contacts</a>
+            </div>
+        </nav>
+        
+        <div class="content">
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla ac augue quis ante blandit blandit eu et massa. Integer libero dui, pellentesque et lacoreet eu, dignissim non ex. Donec a purus non augue rutrum tempor et quis justo. Etiam ultrices ante at elit porta eleusmod. Morbi feugiat tempor massa non venenatis. Suspendisse id leo orci. Fusce sodales elementum purus, eu rutrum ante eleifend quis mauris mauris id vel ut ante bibendum vel lectus. Ut lobortis pede tortor at vitae laoreet mauris ut faucibus lorem eu faucibus lorem lobortis ligula elementus ultricies sed cursus. Mauris mauris mauris mauris sapien quis mauris mauris. Aliquam nec ristie lectus, et cursus augue, ut mauris. Aliquam finibus risus eget congue iaculis, elit sapien convallis mauris, et tincidunt leo dui quis lacus. Fusce a lacus elit dapibus tellus quis dictum.</p>
+        </div>
+    </div>
+</body>
+</html>
